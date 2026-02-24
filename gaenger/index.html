@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Spargel & Erdbeeren Gänger – Regionaler Anbauer in Niedermotzing. Frischer Spargel, Erdbeeren, Hofladen & Geschenkkörbe seit 1991." />
+  <meta name="theme-color" content="#2e5218" />
+  <title>Spargel &amp; Erdbeeren Gänger | Hofladen Niedermotzing</title>
+
+  <!-- Font Awesome 6 Free (CDN) -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- Scroll progress bar -->
+<div id="scroll-progress"></div>
+
+<!-- Back to top -->
+<button id="back-to-top" aria-label="Zurück nach oben">
+  <i class="fa-solid fa-leaf"></i>
+</button>
+
+<!-- ============================================================
+     COOKIE BANNER
+     ============================================================ -->
+<div id="cookie-banner" role="dialog" aria-label="Cookie-Einstellungen">
+  <div class="cookie-text">
+    <h3><i class="fa-solid fa-cookie-bite"></i> &nbsp;Cookie-Einstellungen</h3>
+    <p>Wir nutzen Cookies für ein optimales Erlebnis. Mehr dazu in unserer
+       <a href="#datenschutz">Datenschutzerklärung</a>.</p>
+  </div>
+
+  <div class="cookie-options">
+    <label>
+      <input type="checkbox" checked disabled />
+      Notwendig
+    </label>
+    <label>
+      <input type="checkbox" id="cookie-stats" />
+      Statistik (Matomo)
+    </label>
+  </div>
+
+  <div class="cookie-actions">
+    <button class="btn-cookie btn-cookie-reject" onclick="closeCookie()">
+      Nur notwendige
+    </button>
+    <button class="btn-cookie btn-cookie-accept" onclick="closeCookie()">
+      <i class="fa-solid fa-check"></i> Alle akzeptieren
+    </button>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header id="site-header">
+  <div class="nav-inner">
+
+    <a href="#hero" class="nav-logo" aria-label="Startseite">
+      <!-- white logo shown on transparent hero header -->
+      <img src="images/logo.svg"      class="logo-light" alt="Spargel | Erdbeeren | Hofladen Gänger" />
+      <!-- dark logo shown on scrolled white header -->
+      <img src="images/logo-dark.svg" class="logo-dark"  alt="Spargel | Erdbeeren | Hofladen Gänger" />
+    </a>
+
+    <nav class="nav-links" id="nav-menu" aria-label="Hauptnavigation">
+      <a href="#hofladen">Hofladen</a>
+      <a href="#spargel">Spargel &amp; Erdbeeren</a>
+      <a href="#verkaufsstellen">Verkaufsstellen</a>
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+
+    <div class="nav-right">
+      <a href="https://www.instagram.com/gaenger_spargel/" target="_blank"
+         rel="noopener" aria-label="Instagram" class="nav-social-link">
+        <img src="images/instagram-schwarz.svg" alt="Instagram" />
+      </a>
+      <a href="https://www.facebook.com/spargelgaenger/" target="_blank"
+         rel="noopener" aria-label="Facebook" class="nav-social-link">
+        <img src="images/facebook-schwarz.svg" alt="Facebook" />
+      </a>
+      <a href="#kontakt" class="nav-cta">
+        <i class="fa-regular fa-envelope"></i> Kontakt
+      </a>
+    </div>
+
+    <button class="nav-hamburger" id="nav-hamburger"
+            aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-menu">
+      <i class="fa-solid fa-bars nav-icon-open"></i>
+      <i class="fa-solid fa-xmark nav-icon-close"></i>
+    </button>
+
+  </div>
+</header>
+
+
+<!-- ============================================================
+     HERO SLIDER
+     ============================================================ -->
+<section class="hero" id="hero" aria-label="Willkommen bei Spargel Gänger">
+  <div class="hero-track" id="hero-track">
+
+    <div class="hero-slide active">
+      <img src="images/hero1.jpg"
+           alt="Benedikt und Hans Gänger auf dem Spargelfeld" />
+      <div class="hero-gradient"></div>
+      <div class="hero-content">
+        <p class="hero-label">Spargel &amp; Erdbeeren Gänger · Niedermotzing</p>
+        <h1 class="hero-title">
+          Frischer Spargel &amp; Erdbeeren – direkt vom Familienbetrieb.
+        </h1>
+        <p class="hero-sub">
+          Unser Hofladen ist von Beginn der Spargelernte bis Ende Juli geöffnet.
+        </p>
+        <div class="hero-actions">
+          <a href="#hofladen" class="btn btn-primary">
+            <i class="fa-solid fa-store"></i> Zum Hofladen
+          </a>
+          <a href="#kontakt" class="btn btn-outline-light">
+            <i class="fa-regular fa-map"></i> Anfahrt &amp; Kontakt
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-slide">
+      <img src="images/hero2.jpg"
+           alt="Frische regionale Produkte im Hofladen Gänger" />
+      <div class="hero-gradient"></div>
+      <div class="hero-content">
+        <p class="hero-label">Hofladen &amp; Regionale Spezialitäten</p>
+        <h1 class="hero-title">
+          Regional einkaufen, nachhaltig genießen.
+        </h1>
+        <p class="hero-sub">
+          Ausgesuchte regionale Produkte – von Gemüse über Käse bis hin zu
+          handgemachten Spezialitäten.
+        </p>
+        <div class="hero-actions">
+          <a href="#geschenke" class="btn btn-primary">
+            <i class="fa-solid fa-gift"></i> Geschenkkörbe
+          </a>
+          <a href="#spargel" class="btn btn-outline-light">
+            <i class="fa-solid fa-seedling"></i> Unsere Produkte
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-slide">
+      <img src="images/strawberry.jpg"
+           alt="Frische Erdbeeren – direkt vom Feld" />
+      <div class="hero-gradient"></div>
+      <div class="hero-content">
+        <p class="hero-label">Täglich frisch · seit 1991</p>
+        <h1 class="hero-title">
+          Täglich ab 4 Uhr morgens – für Ihre frische Tagesware.
+        </h1>
+        <p class="hero-sub">
+          Auf über 100 Hektar wächst der beste Spargel Bayerns.
+          Wir ernten täglich bei jedem Wetter.
+        </p>
+        <div class="hero-actions">
+          <a href="#ueber-uns" class="btn btn-primary">
+            <i class="fa-solid fa-book-open"></i> Unsere Geschichte
+          </a>
+          <a href="#spargel" class="btn btn-outline-light">
+            <i class="fa-solid fa-leaf"></i> Spargel &amp; Erdbeeren
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <nav class="hero-nav" aria-label="Slideshow Navigation">
+    <button class="hero-dot active" data-slide="0" aria-label="Folie 1"></button>
+    <button class="hero-dot"        data-slide="1" aria-label="Folie 2"></button>
+    <button class="hero-dot"        data-slide="2" aria-label="Folie 3"></button>
+  </nav>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Entdecken</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     STATS BAR
+     ============================================================ -->
+<div class="stats-bar" aria-label="Zahlen und Fakten">
+  <div class="stats-inner">
+    <div class="stat-item" data-reveal>
+      <div class="stat-number" data-count="100">0</div>
+      <div class="stat-label"><i class="fa-solid fa-leaf"></i> &nbsp;Hektar Spargelfelder</div>
+    </div>
+    <div class="stat-item" data-reveal data-reveal-delay="1">
+      <div class="stat-number">4.</div>
+      <div class="stat-label"><i class="fa-solid fa-people-group"></i> &nbsp;Generation Familienbetrieb</div>
+    </div>
+    <div class="stat-item" data-reveal data-reveal-delay="2">
+      <div class="stat-number" data-count="1991">0</div>
+      <div class="stat-label"><i class="fa-solid fa-calendar-days"></i> &nbsp;Beginn Spargelanbau</div>
+    </div>
+    <div class="stat-item" data-reveal data-reveal-delay="3">
+      <div class="stat-number">4 Uhr</div>
+      <div class="stat-label"><i class="fa-solid fa-sun"></i> &nbsp;Täglicher Erntebeginn</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     IMAGE MOSAIC STRIP
+     ============================================================ -->
+<div class="mosaic-strip" aria-label="Impressionen vom Betrieb Gänger">
+  <div class="mosaic-item mosaic-tall">
+    <img src="images/spargel-original.jpg" alt="Frischer weißer Spargel – Ernte" loading="lazy" />
+    <div class="mosaic-caption"><i class="fa-solid fa-seedling"></i> Spargel</div>
+  </div>
+  <div class="mosaic-item">
+    <img src="images/erdbeeren02-gallery.jpg" alt="Erdbeerpflücken auf dem Feld" loading="lazy" />
+    <div class="mosaic-caption"><i class="fa-solid fa-heart"></i> Erdbeeren</div>
+  </div>
+  <div class="mosaic-item">
+    <img src="images/landmarkt.jpg" alt="Landmarkt Gänger" loading="lazy" />
+    <div class="mosaic-caption"><i class="fa-solid fa-cart-shopping"></i> Marktstand</div>
+  </div>
+  <div class="mosaic-item mosaic-tall">
+    <img src="images/geschenkkoerbe-original.jpg" alt="Regionale Geschenkkörbe" loading="lazy" />
+    <div class="mosaic-caption"><i class="fa-solid fa-gift"></i> Geschenkkörbe</div>
+  </div>
+  <div class="mosaic-item">
+    <img src="images/3generationen.jpg" alt="3 Generationen Familie Gänger" loading="lazy" />
+    <div class="mosaic-caption"><i class="fa-solid fa-people-group"></i> Familie Gänger</div>
+  </div>
+  <div class="mosaic-item">
+    <img src="images/gruener-spargel.jpg" alt="Grüner Spargel frisch geerntet" loading="lazy" />
+    <div class="mosaic-caption"><i class="fa-solid fa-leaf"></i> Grüner Spargel</div>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     HOFLADEN
+     ============================================================ -->
+<section class="section section-bg-cream" id="hofladen">
+  <div class="container">
+    <div class="hofladen-wrap">
+
+      <div class="hofladen-media" data-reveal>
+        <img class="hofladen-img-main"
+             src="images/zwischenheader-hofladen.jpg"
+             alt="Unser Hofladen in Niedermotzing" loading="lazy" />
+        <div class="hofladen-badge">
+          <span class="badge-num">100%</span>
+          <span class="badge-txt">Regional &amp; Frisch</span>
+        </div>
+      </div>
+
+      <div class="hofladen-text" data-reveal data-reveal-delay="2">
+        <p class="eyebrow"><i class="fa-solid fa-store"></i> Hofladen Niedermotzing</p>
+        <h2 class="section-heading">
+          Geöffnet von der Spargelernte bis Ende Juli
+        </h2>
+        <div class="divider"><i class="fa-solid fa-seedling"></i></div>
+        <p class="body-text">
+          In unserem Hofladen in Niedermotzing erleben Sie Regionalität hautnah.
+          Frisches Obst und Gemüse, handverlesene Spezialitäten und eine herzliche
+          Atmosphäre – direkt vom Erzeuger zu Ihnen.
+        </p>
+        <p class="body-text" style="margin-top: 16px;">
+          Wir setzen auf kurze Wege, ehrliche Qualität und Produkte, die nach
+          etwas schmecken. Stöbern Sie durch unser Sortiment:
+        </p>
+
+        <ul class="product-grid" role="list" aria-label="Produktauswahl">
+          <li class="product-item">
+            <i class="fa-solid fa-carrot"></i> Gemüse &amp; Salate
+          </li>
+          <li class="product-item">
+            <i class="fa-solid fa-apple-whole"></i> Obst aus der Region
+          </li>
+          <li class="product-item">
+            <i class="fa-solid fa-cheese"></i> Käse &amp; Milchprodukte
+          </li>
+          <li class="product-item">
+            <i class="fa-solid fa-wine-bottle"></i> Wein &amp; Schnaps
+          </li>
+          <li class="product-item">
+            <i class="fa-solid fa-jar"></i> Marmeladen &amp; Honig
+          </li>
+          <li class="product-item">
+            <i class="fa-solid fa-drumstick-bite"></i> Wurst &amp; Schinken
+          </li>
+          <li class="product-item">
+            <i class="fa-solid fa-bowl-food"></i> Pasta &amp; Nudeln
+          </li>
+          <li class="product-item">
+            <i class="fa-solid fa-droplet"></i> Essig &amp; Öle
+          </li>
+          <li class="product-item">
+            <i class="fa-solid fa-seedling"></i> Bio-Produkte
+          </li>
+          <li class="product-item">
+            <i class="fa-solid fa-bread-slice"></i> Backwaren
+          </li>
+        </ul>
+
+        <a href="#kontakt" class="btn btn-primary" style="margin-top: 36px;">
+          <i class="fa-solid fa-location-dot"></i> Anfahrt &amp; Öffnungszeiten
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SEASON BANNER 1
+     ============================================================ -->
+<div class="season-banner" role="img" aria-label="Spargelfeld im Morgenlicht">
+  <img src="images/zwischenheader.jpg"
+       alt="Spargelfeld Gänger – tägliche Früherernte" loading="lazy" />
+  <div class="season-banner-overlay">
+    <div class="season-banner-content">
+      <blockquote>
+        „Täglich ab 4 Uhr morgens ernten wir für Sie – bei jedem Wetter."
+      </blockquote>
+      <cite><i class="fa-solid fa-quote-left"></i> &nbsp;Familie Gänger, Niedermotzing</cite>
+    </div>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     GESCHENKKÖRBE
+     ============================================================ -->
+<section class="section section-bg-white" id="geschenke">
+  <div class="container">
+    <div class="geschenke-wrap">
+
+      <div class="geschenke-img-wrap" data-reveal>
+        <div class="geschenke-accent"></div>
+        <img src="images/geschenkkoerbe.jpg"
+             alt="Geschenkkörbe und Schmankerlkiste von Spargel Gänger"
+             loading="lazy" />
+      </div>
+
+      <div data-reveal data-reveal-delay="2">
+        <p class="eyebrow"><i class="fa-solid fa-gift"></i> Regionale Spezialitäten</p>
+        <h2 class="section-heading">
+          Geschenkkörbe &amp; Schmankerlkiste
+        </h2>
+        <div class="divider"><i class="fa-solid fa-heart"></i></div>
+
+        <div class="gift-cards">
+
+          <div class="gift-card">
+            <div class="gift-card-header">
+              <i class="fa-solid fa-basket-shopping"></i>
+              <h3>Individuelle Geschenkkörbe</h3>
+            </div>
+            <p>
+              Persönlich zusammengestellt nach Ihren Wünschen – aus den besten
+              regionalen Produkten unseres Hofladens. Ob Geburtstag, Jubiläum
+              oder einfach Danke sagen.
+            </p>
+            <div class="tag-cloud">
+              <span class="tag"><i class="fa-solid fa-jar"></i> Marmeladen</span>
+              <span class="tag"><i class="fa-solid fa-honeypot"></i> Honig</span>
+              <span class="tag"><i class="fa-solid fa-drumstick-bite"></i> Wurst</span>
+              <span class="tag"><i class="fa-solid fa-wine-bottle"></i> Wein</span>
+              <span class="tag"><i class="fa-solid fa-glass-water"></i> Schnaps</span>
+              <span class="tag"><i class="fa-solid fa-bowl-food"></i> Pasta</span>
+              <span class="tag"><i class="fa-solid fa-droplet"></i> Essig &amp; Öl</span>
+              <span class="tag"><i class="fa-solid fa-seedling"></i> Bio</span>
+            </div>
+          </div>
+
+          <div class="gift-card">
+            <div class="gift-card-header">
+              <i class="fa-solid fa-box-open"></i>
+              <h3>Schmankerlkiste</h3>
+            </div>
+            <p>
+              Eine edel gravierte Holzkiste, gefüllt mit ausgesuchten
+              Köstlichkeiten aus dem Landkreis Straubing-Bogen – dekoriert mit
+              natürlichen saisonalen Materialien. Das perfekte Geschenk mit
+              regionalem Charakter.
+            </p>
+            <a href="https://www.schmankerlkiste.info" target="_blank"
+               rel="noopener" class="btn btn-primary" style="margin-top: 18px; font-size: 0.75rem;">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              www.schmankerlkiste.info
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SPARGEL & ERDBEEREN
+     ============================================================ -->
+<section class="produkte-section" id="spargel">
+  <div class="container">
+
+    <div class="produkte-header" data-reveal>
+      <p class="eyebrow" style="justify-content: center;">
+        <i class="fa-solid fa-seedling"></i> Unsere Hauptprodukte
+      </p>
+      <h2 class="section-heading light">
+        Ihr Spargel- &amp; Erdbeeranbauer in Bayern
+      </h2>
+      <p class="body-text light wide" style="margin: 20px auto 0; text-align: center;">
+        Auf über 100 Hektar kultivieren wir Spargel als Hauptprodukt. Unsere
+        Ware finden Sie auf Märkten in ganz Bayern, in Delikatessengeschäften
+        und in gehobenen Restaurants der Region.
+      </p>
+    </div>
+
+    <div class="produkte-grid">
+
+      <div class="produkt-card" data-reveal>
+        <img src="images/spargel.jpg"
+             alt="Weißer und grüner Spargel von Gänger" loading="lazy" />
+        <div class="produkt-overlay">
+          <span class="produkt-tag">
+            <i class="fa-solid fa-award"></i> Hauptprodukt
+          </span>
+          <h3>Grüner &amp; Weißer Spargel</h3>
+          <p>
+            Täglich frisch geerntet auf über 100 Hektar – pünktlich auf den
+            Märkten, in Restaurants und im Hofladen.
+          </p>
+        </div>
+      </div>
+
+      <div class="produkt-card" data-reveal data-reveal-delay="2">
+        <img src="images/erdbeeren02.jpg"
+             alt="Frische Erdbeeren von Gänger" loading="lazy" />
+        <div class="produkt-overlay">
+          <span class="produkt-tag">
+            <i class="fa-solid fa-heart"></i> Saisonprodukt
+          </span>
+          <h3>Erdbeeren</h3>
+          <p>
+            Saftig, reif, voller Geschmack – frisch gepflückt und erhältlich
+            im Hofladen sowie an unseren Verkaufsstellen.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="season-notice" data-reveal>
+      <div class="season-notice-icon">
+        <i class="fa-regular fa-calendar-xmark"></i>
+      </div>
+      <div class="season-notice-text">
+        <h3>Die Spargel- und Erdbeer-Saison 2025 ist beendet</h3>
+        <p>
+          Wir bedanken uns herzlich bei allen Kunden für die tolle Saison 2025 und
+          freuen uns auf die Saison 2026. Bis dahin: Besuchen Sie uns im Hofladen
+          mit unserem ganzjährigen regionalen Sortiment.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ============================================================
+     ÜBER UNS / FIRMENGESCHICHTE
+     ============================================================ -->
+<div class="season-banner" role="img" aria-label="Über uns – Familie Gänger">
+  <img src="images/zwischenheader-ueberuns.jpg"
+       alt="Über uns – Spargel & Erdbeeren Gänger" loading="lazy" />
+  <div class="season-banner-overlay">
+    <div class="season-banner-content">
+      <blockquote>Gemüsebau mit Herz &amp; Seele – seit vier Generationen.</blockquote>
+      <cite><i class="fa-solid fa-leaf"></i> &nbsp;Familienbetrieb Gänger seit den 1970ern</cite>
+    </div>
+  </div>
+</div>
+
+<section class="section section-bg-cream" id="ueber-uns">
+  <div class="container">
+    <div class="about-wrap">
+
+      <div class="about-text" data-reveal>
+        <p class="eyebrow"><i class="fa-solid fa-book-open"></i> Unsere Geschichte</p>
+        <h2 class="section-heading">Gemüsebau mit Herz &amp; Seele</h2>
+        <div class="divider"><i class="fa-solid fa-leaf"></i></div>
+
+        <p class="body-text">
+          Der Betrieb Gänger ist ein Familienunternehmen in vierter Generation auf dem
+          ehemaligen Burgstallerhof, direkt neben der Kirche in Niedermotzing.
+        </p>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-year">1970er</div>
+            <div class="tl-desc">
+              Vater Hans Gänger vollzieht den mutigen Wandel vom Getreide- und
+              Milchbetrieb zur Gemüseproduktion. Erste Kulturen: Möhren, Sellerie,
+              grüne Bohnen und Salat.
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">1991</div>
+            <div class="tl-desc">
+              Beginn des Spargelanbaus auf zunächst 1,5 Hektar. Was damals noch
+              belächelt wurde, entwickelt sich zur Erfolgsgeschichte.
+            </div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">Heute</div>
+            <div class="tl-desc">
+              Über 100 Hektar Spargelfelder. Täglich ab 4 Uhr morgens
+              erntet das Team – bei jedem Wetter – damit um 6 Uhr
+              frischer Spargel auf Märkten, in Restaurants und im Hofladen ist.
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-pills" data-reveal data-reveal-delay="2">
+          <div class="stat-pill">
+            <div class="pill-num">100</div>
+            <div class="pill-label">Hektar Felder</div>
+          </div>
+          <div class="stat-pill">
+            <div class="pill-num">4.</div>
+            <div class="pill-label">Generation</div>
+          </div>
+          <div class="stat-pill">
+            <div class="pill-num">30+</div>
+            <div class="pill-label">Jahre Erfahrung</div>
+          </div>
+          <div class="stat-pill">
+            <div class="pill-num">4 Uhr</div>
+            <div class="pill-label">Tägliche Ernte</div>
+          </div>
+        </div>
+      </div>
+
+      <div data-reveal data-reveal-delay="2">
+        <div class="gallery-grid" aria-label="Bildergalerie Familie Gänger">
+          <div class="gallery-item">
+            <img src="images/familie-gaenger.jpg"
+                 alt="Familie Gänger" loading="lazy" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/gruener-spargel.jpg"
+                 alt="Grüner Spargel frisch geerntet" loading="lazy" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/hero1.jpg"
+                 alt="Spargelfeld Familie Gänger" loading="lazy" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/spargel.jpg"
+                 alt="Weißer Spargel Ernte" loading="lazy" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/erdbeeren.jpg"
+                 alt="Frische Erdbeeren" loading="lazy" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/spargel-original.jpg"
+                 alt="Frischer Spargel – Tagesernte" loading="lazy" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/erdbeeren02-gallery.jpg"
+                 alt="Erdbeeren pflücken auf dem Feld" loading="lazy" />
+          </div>
+          <div class="gallery-item">
+            <img src="images/erdbeeren02.jpg"
+                 alt="Frische Erdbeeren vom Feld" loading="lazy" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     VERKAUFSSTELLEN
+     ============================================================ -->
+<section class="section section-bg-white" id="verkaufsstellen">
+  <div class="container">
+
+    <div class="verkauf-intro" data-reveal>
+      <p class="eyebrow" style="justify-content: center;">
+        <i class="fa-solid fa-location-dot"></i> Wo Sie uns finden
+      </p>
+      <h2 class="section-heading">Unsere Verkaufsstellen</h2>
+      <p class="body-text wide" style="margin: 16px auto 0; text-align: center;">
+        Frischer Spargel und Erdbeeren – erhältlich im Hofladen, auf Märkten
+        und in ausgewählten Restaurants und Fachgeschäften in ganz Bayern.
+      </p>
+    </div>
+
+    <div class="verkauf-cards">
+
+      <article class="verkauf-card verkauf-card--photo" data-reveal>
+        <div class="verkauf-photo">
+          <img src="images/zwischenheader-hofladen.jpg" alt="Hofladen Gänger in Niedermotzing" loading="lazy" />
+          <div class="verkauf-photo-overlay">
+            <div class="verkauf-icon"><i class="fa-solid fa-house-chimney"></i></div>
+          </div>
+        </div>
+        <div class="verkauf-body">
+          <h3>Hofladen</h3>
+          <p>
+            Direkt auf dem Hof in Niedermotzing.<br />
+            Geöffnet von der Spargelernte bis Ende Juli.
+          </p>
+          <p class="verkauf-address">
+            <i class="fa-solid fa-location-dot"></i>
+            Donaustraße 38 · 94345 Niedermotzing
+          </p>
+        </div>
+      </article>
+
+      <article class="verkauf-card verkauf-card--photo" data-reveal data-reveal-delay="1">
+        <div class="verkauf-photo">
+          <img src="images/landmarkt02.jpg" alt="Marktstand Gänger auf dem Wochenmarkt" loading="lazy" />
+          <div class="verkauf-photo-overlay">
+            <div class="verkauf-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          </div>
+        </div>
+        <div class="verkauf-body">
+          <h3>Wochenmärkte</h3>
+          <p>
+            Auf Märkten in ganz Bayern. Täglich ab 4 Uhr frisch
+            geerntet – damit Sie morgens die beste Ware bekommen.
+          </p>
+          <p class="verkauf-address">
+            <i class="fa-solid fa-map-pin"></i>
+            Bayernweit auf Wochen- &amp; Bauernmärkten
+          </p>
+        </div>
+      </article>
+
+      <article class="verkauf-card verkauf-card--photo" data-reveal data-reveal-delay="2">
+        <div class="verkauf-photo">
+          <img src="images/landmarkt03.jpg" alt="Gastronomie-Belieferung mit frischem Spargel" loading="lazy" />
+          <div class="verkauf-photo-overlay">
+            <div class="verkauf-icon"><i class="fa-solid fa-utensils"></i></div>
+          </div>
+        </div>
+        <div class="verkauf-body">
+          <h3>Restaurants &amp; Handel</h3>
+          <p>
+            In gehobenen Restaurants und Delikatessengeschäften.
+            Spitzenköche schätzen unsere täglich frische Qualitätsware.
+          </p>
+          <p class="verkauf-address">
+            <i class="fa-solid fa-star"></i>
+            Ausgewählte Gastronomie &amp; Fachhandel
+          </p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     KONTAKT
+     ============================================================ -->
+<section class="kontakt-section" id="kontakt">
+  <div class="container">
+    <div class="kontakt-wrap">
+
+      <!-- LEFT: Info -->
+      <div data-reveal>
+        <p class="eyebrow" style="color: var(--green-light);">
+          <i class="fa-solid fa-envelope"></i> Kommen Sie vorbei
+        </p>
+        <h2 class="section-heading light">
+          Wir freuen uns auf Ihren Besuch
+        </h2>
+        <div class="divider" style="--beige:#ffffff22;"><i class="fa-solid fa-leaf" style="color:var(--green-light)"></i></div>
+
+        <ul class="kontakt-info-list" role="list">
+          <li class="kontakt-row">
+            <div class="kontakt-row-icon">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <div class="kontakt-row-label">Adresse</div>
+              <div class="kontakt-row-value">
+                Spargel &amp; Erdbeeren Gänger<br />
+                Donaustraße 38<br />
+                94345 Niedermotzing
+              </div>
+            </div>
+          </li>
+          <li class="kontakt-row">
+            <div class="kontakt-row-icon">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <div class="kontakt-row-label">Telefon</div>
+              <div class="kontakt-row-value">
+                <a href="tel:+4994299485900">09429 / 948590</a>
+              </div>
+            </div>
+          </li>
+          <li class="kontakt-row">
+            <div class="kontakt-row-icon">
+              <i class="fa-solid fa-fax"></i>
+            </div>
+            <div>
+              <div class="kontakt-row-label">Fax</div>
+              <div class="kontakt-row-value">09429 / 94859 - 29</div>
+            </div>
+          </li>
+          <li class="kontakt-row">
+            <div class="kontakt-row-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <div class="kontakt-row-label">E-Mail</div>
+              <div class="kontakt-row-value">
+                <a href="mailto:info@spargel-gaenger.de">info@spargel-gaenger.de</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="opening-box">
+          <h4>
+            <i class="fa-regular fa-clock"></i> Öffnungszeiten Hofladen
+          </h4>
+          <p>
+            Von Beginn der Spargelernte (ca. April) bis Ende Juli<br />
+            Aktuelle Zeiten bitte telefonisch erfragen.
+          </p>
+        </div>
+
+        <div class="social-row">
+          <a href="https://www.instagram.com/gaenger_spargel/"
+             target="_blank" rel="noopener" class="social-btn">
+            <i class="fa-brands fa-instagram"></i> Instagram
+          </a>
+          <a href="https://www.facebook.com/spargelgaenger/"
+             target="_blank" rel="noopener" class="social-btn">
+            <i class="fa-brands fa-facebook-f"></i> Facebook
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Form -->
+      <div data-reveal data-reveal-delay="2">
+        <form class="kontakt-form" id="kontakt-form"
+              aria-label="Kontaktformular" onsubmit="handleForm(event)" novalidate>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="f-vorname">
+                <i class="fa-regular fa-user"></i> Vorname *
+              </label>
+              <input type="text" id="f-vorname" name="vorname"
+                     placeholder="Max" required autocomplete="given-name" />
+            </div>
+            <div class="field">
+              <label for="f-nachname">Nachname *</label>
+              <input type="text" id="f-nachname" name="nachname"
+                     placeholder="Mustermann" required autocomplete="family-name" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="f-strasse">
+                <i class="fa-solid fa-road"></i> Straße &amp; Nr.
+              </label>
+              <input type="text" id="f-strasse" name="strasse"
+                     placeholder="Musterstraße 1" autocomplete="street-address" />
+            </div>
+            <div class="field">
+              <label for="f-ort">PLZ &amp; Ort</label>
+              <input type="text" id="f-ort" name="ort"
+                     placeholder="94345 Niedermotzing" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="f-telefon">
+                <i class="fa-solid fa-phone"></i> Telefon
+              </label>
+              <input type="tel" id="f-telefon" name="telefon"
+                     placeholder="09429 000000" autocomplete="tel" />
+            </div>
+            <div class="field">
+              <label for="f-email">
+                <i class="fa-solid fa-at"></i> E-Mail *
+              </label>
+              <input type="email" id="f-email" name="email"
+                     placeholder="max@beispiel.de" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-nachricht">
+              <i class="fa-regular fa-message"></i> Ihre Nachricht *
+            </label>
+            <textarea id="f-nachricht" name="nachricht"
+                      placeholder="Schreiben Sie uns…" required></textarea>
+          </div>
+
+          <div class="form-consent">
+            <input type="checkbox" id="f-datenschutz" name="datenschutz" required />
+            <label for="f-datenschutz">
+              Ich habe die <a href="#datenschutz">Datenschutzerklärung</a> gelesen
+              und stimme der Verarbeitung meiner Daten zu. *
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-gold">
+            <i class="fa-solid fa-paper-plane"></i> Nachricht absenden
+          </button>
+
+          <div class="form-success" id="form-success" role="alert">
+            <i class="fa-solid fa-circle-check"></i>
+            Vielen Dank! Wir melden uns in Kürze bei Ihnen.
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     MAP
+     ============================================================ -->
+<div class="map-wrap" aria-label="Karte – Spargel Gänger Niedermotzing">
+  <!-- OpenStreetMap embed – no API key required, always works -->
+  <iframe
+    src="https://www.openstreetmap.org/export/embed.html?bbox=12.480%2C48.908%2C12.532%2C48.936&amp;layer=mapnik&amp;marker=48.921927%2C12.506002"
+    allowfullscreen="" loading="lazy"
+    title="Standort Spargel &amp; Erdbeeren Gänger, Donaustraße 38, 94345 Niedermotzing"
+    style="border:none;">
+  </iframe>
+  <div class="map-overlay-card">
+    <div class="map-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+    <div>
+      <strong>Spargel &amp; Erdbeeren Gänger</strong><br />
+      Donaustraße 38 · 94345 Niedermotzing<br />
+      <a href="https://maps.google.com/?q=G%C3%A4nger+Spargel+%26+Erdbeeren,+Donaustra%C3%9Fe+38,+94345+Niedermotzing"
+         target="_blank" rel="noopener" class="map-directions-link">
+        <i class="fa-solid fa-diamond-turn-right"></i> In Google Maps öffnen
+      </a>
+    </div>
+  </div>
+</div>
+
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-top">
+    <a href="#hero" class="footer-logo" aria-label="Startseite">
+      <img src="images/logo.svg" alt="Spargel | Erdbeeren | Hofladen Gänger" />
+    </a>
+    <ul class="footer-links" role="list">
+      <li><a href="#impressum">Impressum</a></li>
+      <li><a href="#disclaimer">Disclaimer</a></li>
+      <li><a href="#datenschutz">Datenschutz</a></li>
+    </ul>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/gaenger_spargel/"
+         target="_blank" rel="noopener" aria-label="Instagram">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://www.facebook.com/spargelgaenger/"
+         target="_blank" rel="noopener" aria-label="Facebook">
+        <i class="fa-brands fa-facebook-f"></i>
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="footer-copy">
+      &copy; 2026 Spargel &amp; Erdbeeren Gänger &mdash; Donaustraße 38, 94345 Niedermotzing
+    </p>
+    <p class="footer-credit">
+      Website-Konzept &amp; Design ·
+      <a href="mailto:info@spargel-gaenger.de">Für Fragen &amp; Anpassungen</a>
+    </p>
+  </div>
+</footer>
+
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+/* ---- Cookie banner ---- */
+function closeCookie() {
+  var b = document.getElementById('cookie-banner');
+  b.style.transition = 'opacity .4s, transform .4s';
+  b.style.opacity    = '0';
+  b.style.transform  = 'translateY(100%)';
+  setTimeout(function () { b.style.display = 'none'; }, 420);
+}
+
+/* ---- Scroll progress bar ---- */
+var progressBar = document.getElementById('scroll-progress');
+function updateProgress() {
+  var scrollTop  = window.scrollY;
+  var docHeight  = document.documentElement.scrollHeight - window.innerHeight;
+  var pct        = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+  progressBar.style.width = pct + '%';
+}
+
+/* ---- Sticky header + back-to-top visibility ---- */
+var hdr       = document.getElementById('site-header');
+var backToTop = document.getElementById('back-to-top');
+window.addEventListener('scroll', function () {
+  hdr.classList.toggle('scrolled', window.scrollY > 60);
+  backToTop.classList.toggle('visible', window.scrollY > 500);
+  updateProgress();
+}, { passive: true });
+
+backToTop.addEventListener('click', function () {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ---- Mobile nav ---- */
+var hamburger = document.getElementById('nav-hamburger');
+var navMenu   = document.getElementById('nav-menu');
+hamburger.addEventListener('click', function () {
+  var open = navMenu.classList.toggle('open');
+  hamburger.classList.toggle('open', open);
+  hamburger.setAttribute('aria-expanded', String(open));
+  document.body.style.overflow = open ? 'hidden' : '';
+});
+navMenu.querySelectorAll('a').forEach(function (a) {
+  a.addEventListener('click', function () {
+    navMenu.classList.remove('open');
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  });
+});
+
+/* ---- Hero slider with Ken Burns ---- */
+(function () {
+  var slides  = document.querySelectorAll('.hero-slide');
+  var dots    = document.querySelectorAll('.hero-dot');
+  var current = 0;
+  var timer;
+  function activate(idx) {
+    slides[current].classList.remove('active');
+    dots[current].classList.remove('active');
+    dots[current].setAttribute('aria-selected', 'false');
+    current = idx;
+    slides[current].classList.add('active');
+    dots[current].classList.add('active');
+    dots[current].setAttribute('aria-selected', 'true');
+  }
+  dots.forEach(function (d, i) {
+    d.addEventListener('click', function () {
+      clearInterval(timer);
+      activate(i);
+      timer = setInterval(function () { activate((current + 1) % slides.length); }, 6500);
+    });
+  });
+  timer = setInterval(function () { activate((current + 1) % slides.length); }, 6500);
+})();
+
+/* ---- Animated stat counters ---- */
+function animateCounter(el, target, duration) {
+  var startTime = null;
+  var startVal  = 0;
+  function step(timestamp) {
+    if (!startTime) startTime = timestamp;
+    var elapsed  = timestamp - startTime;
+    var progress = Math.min(elapsed / duration, 1);
+    // Ease-out cubic
+    var ease = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.round(startVal + ease * (target - startVal));
+    if (progress < 1) requestAnimationFrame(step);
+    else el.textContent = target;
+  }
+  requestAnimationFrame(step);
+}
+
+/* ---- Smooth scroll with header offset ---- */
+document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    var id = this.getAttribute('href');
+    var el = id === '#' ? document.documentElement : document.querySelector(id);
+    if (!el) return;
+    e.preventDefault();
+    var offset = document.getElementById('site-header').offsetHeight + 12;
+    window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - offset, behavior: 'smooth' });
+  });
+});
+
+/* ---- Scroll reveal + counter trigger ---- */
+(function () {
+  var els = document.querySelectorAll('[data-reveal]');
+  var io  = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('revealed');
+        // Trigger counters inside revealed elements
+        entry.target.querySelectorAll('[data-count]').forEach(function (counter) {
+          var target = parseInt(counter.getAttribute('data-count'), 10);
+          animateCounter(counter, target, 1800);
+        });
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  els.forEach(function (el) { io.observe(el); });
+
+  // Also observe counter elements at top level (outside data-reveal parents)
+  document.querySelectorAll('[data-count]').forEach(function (counter) {
+    var cIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          var target = parseInt(entry.target.getAttribute('data-count'), 10);
+          animateCounter(entry.target, target, 2000);
+          cIo.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    cIo.observe(counter);
+  });
+})();
+
+/* ---- Contact form (demo) ---- */
+function handleForm(e) {
+  e.preventDefault();
+  var form = document.getElementById('kontakt-form');
+  var ok   = document.getElementById('form-success');
+  form.querySelectorAll('input:not([type="checkbox"]), textarea').forEach(function (f) { f.value = ''; });
+  document.getElementById('f-datenschutz').checked = false;
+  ok.style.display = 'flex';
+  setTimeout(function () { ok.style.display = 'none'; }, 7000);
+}
+
+/* ---- Active nav link on scroll ---- */
+(function () {
+  var sections = document.querySelectorAll('section[id], div.produkte-section[id]');
+  var links    = document.querySelectorAll('.nav-links a');
+  var hdrH     = function () { return document.getElementById('site-header').offsetHeight; };
+  window.addEventListener('scroll', function () {
+    var pos = window.scrollY + hdrH() + 40;
+    var active = '';
+    sections.forEach(function (s) {
+      if (s.offsetTop <= pos) active = s.id;
+    });
+    links.forEach(function (l) {
+      l.classList.toggle('active', l.getAttribute('href') === '#' + active);
+    });
+  }, { passive: true });
+})();
+</script>
+
+</body>
+</html>
